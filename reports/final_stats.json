@@ -1,0 +1,51 @@
+{
+  "total_questions": 218,
+  "topics": {
+    "Algebra": {
+      "count": 96,
+      "subtopics": {
+        "Linear Equations and Inequalities": 45,
+        "Quadratic Equations": 35,
+        "Radicals": 8,
+        "Functions": 6,
+        "Systems of Equations": 2
+      }
+    },
+    "Geometry and Trigonometry": {
+      "count": 83,
+      "subtopics": {
+        "Coordinate Geometry": 9,
+        "Circles": 12,
+        "Trigonometry": 24,
+        "Triangles": 5,
+        "Area and Volume": 33
+      }
+    },
+    "Advanced Math": {
+      "count": 32,
+      "subtopics": {
+        "Complex Numbers": 23,
+        "Logarithmic Functions": 9
+      }
+    },
+    "Problem-Solving and Data Analysis": {
+      "count": 7,
+      "subtopics": {
+        "Probability": 5,
+        "Linear Models": 2
+      }
+    }
+  },
+  "difficulty_distribution": {
+    "Easy": 99,
+    "Medium": 117,
+    "Hard": 2
+  },
+  "confidence_stats": {
+    "high_confidence": 0,
+    "medium_confidence": 148,
+    "low_confidence": 70,
+    "average": 0.152,
+    "median": 0.143
+  }
+}

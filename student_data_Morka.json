@@ -1,0 +1,722 @@
+{
+  "student_id": "Morka",
+  "created_at": "2025-08-05T09:23:32.733820",
+  "preferred_subjects": [],
+  "subject_abilities": {
+    "Math": 0.45449695923602657
+  },
+  "bandit_summary": {
+    "subject_bandits": 1,
+    "topic_bandits": 4,
+    "subtopic_bandits": 21,
+    "total_bandits": 26
+  },
+  "subject_bandits": {
+    "Math": {
+      "bandit_key": "subject_Math",
+      "alpha": 11.484397016505046,
+      "beta": 20.515602983494954,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.21,
+          1.79
+        ],
+        [
+          2.21,
+          1.79
+        ],
+        [
+          3.05,
+          1.9500000000000002
+        ],
+        [
+          3.21258064516129,
+          2.78741935483871
+        ],
+        [
+          3.333391455972101,
+          3.6666085440278993
+        ],
+        [
+          3.461060628904432,
+          4.5389393710955686
+        ],
+        [
+          3.641060628904432,
+          5.358939371095569
+        ],
+        [
+          3.7536294362438816,
+          6.24637056375612
+        ],
+        [
+          3.8518112544256997,
+          7.148188745574302
+        ],
+        [
+          4.673455090042138,
+          7.326544909957864
+        ],
+        [
+          4.923889872650833,
+          8.076110127349168
+        ],
+        [
+          5.059520124751674,
+          8.940479875248327
+        ],
+        [
+          5.969520124751674,
+          9.030479875248327
+        ],
+        [
+          6.117755418869321,
+          9.88224458113068
+        ],
+        [
+          7.027755418869321,
+          9.97224458113068
+        ],
+        [
+          7.14132684744075,
+          10.85867315255925
+        ],
+        [
+          7.292948469062371,
+          11.707051530937628
+        ],
+        [
+          8.26136952169395,
+          11.73863047830605
+        ],
+        [
+          8.38259401148987,
+          12.61740598851013
+        ],
+        [
+          8.631165440061299,
+          13.368834559938701
+        ],
+        [
+          8.758329619165776,
+          14.241670380834224
+        ],
+        [
+          8.870898426505226,
+          15.129101573494774
+        ],
+        [
+          9.07292154789251,
+          15.92707845210749
+        ],
+        [
+          9.16024638865684,
+          16.83975361134316
+        ],
+        [
+          9.37302989381148,
+          17.62697010618852
+        ],
+        [
+          9.515053015198763,
+          18.484946984801237
+        ],
+        [
+          9.725053015198764,
+          19.274946984801236
+        ],
+        [
+          10.523755305275099,
+          19.4762446947249
+        ],
+        [
+          11.312578834686864,
+          19.687421165313136
+        ],
+        [
+          11.484397016505046,
+          20.515602983494954
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.658820",
+      "last_updated": "2025-08-05T09:30:52.575136"
+    }
+  },
+  "topic_bandits": {
+    "Math_Algebra": {
+      "bandit_key": "topic_Math_Algebra",
+      "alpha": 2.5320041943974987,
+      "beta": 4.467995805602501,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.1625806451612903,
+          1.8374193548387097
+        ],
+        [
+          2.27514945250074,
+          2.72485054749926
+        ],
+        [
+          2.4107797046015804,
+          3.5892202953984196
+        ],
+        [
+          2.5320041943974987,
+          4.467995805602501
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.658820",
+      "last_updated": "2025-08-05T09:28:54.883526"
+    },
+    "Math_Geometry and Trigonometry": {
+      "bandit_key": "topic_Math_Geometry and Trigonometry",
+      "alpha": 3.887259341368114,
+      "beta": 8.112740658631886,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.1208108108108108,
+          1.8791891891891892
+        ],
+        [
+          1.2484799837431417,
+          2.7515200162568583
+        ],
+        [
+          1.4284799837431417,
+          3.5715200162568586
+        ],
+        [
+          2.25012381935958,
+          3.7498761806404204
+        ],
+        [
+          2.3626926266990296,
+          4.63730737330097
+        ],
+        [
+          2.564715748086313,
+          5.4352842519136875
+        ],
+        [
+          2.7067388694735963,
+          6.293261130526404
+        ],
+        [
+          2.9167388694735963,
+          7.083261130526404
+        ],
+        [
+          3.715441159549932,
+          7.284558840450068
+        ],
+        [
+          3.887259341368114,
+          8.112740658631886
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:30:52.575136"
+    },
+    "Math_Advanced Math": {
+      "bandit_key": "topic_Math_Advanced Math",
+      "alpha": 4.265952970174482,
+      "beta": 5.734047029825519,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.8399999999999999,
+          1.1600000000000001
+        ],
+        [
+          2.75,
+          1.2500000000000002
+        ],
+        [
+          2.8982352941176472,
+          2.101764705882353
+        ],
+        [
+          3.049856915739269,
+          2.9501430842607315
+        ],
+        [
+          3.1770210948437465,
+          3.822978905156254
+        ],
+        [
+          3.2643459356080777,
+          4.735654064391923
+        ],
+        [
+          3.4771294407627167,
+          5.522870559237284
+        ],
+        [
+          4.265952970174482,
+          5.734047029825519
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:30:27.571137"
+    },
+    "Math_Problem-Solving and Data Analysis": {
+      "bandit_key": "topic_Math_Problem-Solving and Data Analysis",
+      "alpha": 3.7991805105649497,
+      "beta": 5.20081948943505,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.21,
+          1.79
+        ],
+        [
+          1.3081818181818181,
+          2.691818181818182
+        ],
+        [
+          1.5586166007905138,
+          3.441383399209486
+        ],
+        [
+          2.4686166007905137,
+          3.531383399209486
+        ],
+        [
+          2.582188029361942,
+          4.417811970638057
+        ],
+        [
+          3.550609081993521,
+          4.449390918006478
+        ],
+        [
+          3.7991805105649497,
+          5.20081948943505
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:29:00.460137"
+    }
+  },
+  "subtopic_bandits": {
+    "Math_Algebra_Linear Equations and Inequalities": {
+      "bandit_key": "subtopic_Math_Algebra_Linear Equations and Inequalities",
+      "alpha": 1.1125688073394495,
+      "beta": 1.8874311926605505,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.1125688073394495,
+          1.8874311926605505
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.658820",
+      "last_updated": "2025-08-05T09:25:13.312614"
+    },
+    "Math_Algebra_Quadratic Equations": {
+      "bandit_key": "subtopic_Math_Algebra_Quadratic Equations",
+      "alpha": 2.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:24:22.141616"
+    },
+    "Math_Geometry and Trigonometry_Coordinate Geometry": {
+      "bandit_key": "subtopic_Math_Geometry and Trigonometry_Coordinate Geometry",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Geometry and Trigonometry_Circles": {
+      "bandit_key": "subtopic_Math_Geometry and Trigonometry_Circles",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Geometry and Trigonometry_Trigonometry": {
+      "bandit_key": "subtopic_Math_Geometry and Trigonometry_Trigonometry",
+      "alpha": 2.2271822738194773,
+      "beta": 3.7728177261805227,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.1208108108108108,
+          1.8791891891891892
+        ],
+        [
+          1.2484799837431417,
+          2.7515200162568583
+        ],
+        [
+          1.4284799837431417,
+          3.5715200162568586
+        ],
+        [
+          2.2271822738194773,
+          3.7728177261805227
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:30:20.142133"
+    },
+    "Math_Geometry and Trigonometry_Triangles": {
+      "bandit_key": "subtopic_Math_Geometry and Trigonometry_Triangles",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Advanced Math_Complex Numbers": {
+      "bandit_key": "subtopic_Math_Advanced Math_Complex Numbers",
+      "alpha": 2.3677176760568344,
+      "beta": 4.632282323943166,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.1516216216216217,
+          1.8483783783783783
+        ],
+        [
+          1.2787858007260993,
+          2.7212141992739007
+        ],
+        [
+          1.3661106414904305,
+          3.6338893585095695
+        ],
+        [
+          1.5788941466450697,
+          4.421105853354931
+        ],
+        [
+          2.3677176760568344,
+          4.632282323943166
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:30:27.571137"
+    },
+    "Math_Geometry and Trigonometry_Area and Volume": {
+      "bandit_key": "subtopic_Math_Geometry and Trigonometry_Area and Volume",
+      "alpha": 2.6600770675486363,
+      "beta": 5.339922932451364,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.8216438356164384,
+          1.1783561643835616
+        ],
+        [
+          1.934212642955888,
+          2.065787357044112
+        ],
+        [
+          2.136235764343171,
+          2.863764235656829
+        ],
+        [
+          2.2782588857304544,
+          3.7217411142695456
+        ],
+        [
+          2.4882588857304544,
+          4.511741114269546
+        ],
+        [
+          2.6600770675486363,
+          5.339922932451364
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:30:52.575136"
+    },
+    "Math_Advanced Math_Logarithmic Functions": {
+      "bandit_key": "subtopic_Math_Advanced Math_Logarithmic Functions",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Algebra_Radicals": {
+      "bandit_key": "subtopic_Math_Algebra_Radicals",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Algebra_Functions": {
+      "bandit_key": "subtopic_Math_Algebra_Functions",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Problem-Solving and Data Analysis_Probability": {
+      "bandit_key": "subtopic_Math_Problem-Solving and Data Analysis_Probability",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:23:40.661818"
+    },
+    "Math_Problem-Solving and Data Analysis_Linear Models": {
+      "bandit_key": "subtopic_Math_Problem-Solving and Data Analysis_Linear Models",
+      "alpha": 1.9684210526315788,
+      "beta": 1.0315789473684212,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.9684210526315788,
+          1.0315789473684212
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.661818",
+      "last_updated": "2025-08-05T09:28:42.399522"
+    },
+    "Math_Algebra_Systems of Equations": {
+      "bandit_key": "subtopic_Math_Algebra_Systems of Equations",
+      "alpha": 1.419435387058049,
+      "beta": 3.5805646129419513,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.1625806451612903,
+          1.8374193548387097
+        ],
+        [
+          1.2982108972621307,
+          2.7017891027378695
+        ],
+        [
+          1.419435387058049,
+          3.5805646129419513
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.662815",
+      "last_updated": "2025-08-05T09:28:54.883526"
+    },
+    "Math_Advanced Math_Polynomial Operations": {
+      "bandit_key": "subtopic_Math_Advanced Math_Polynomial Operations",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.663815",
+      "last_updated": "2025-08-05T09:23:40.663815"
+    },
+    "Math_Algebra_Exponential Functions": {
+      "bandit_key": "subtopic_Math_Algebra_Exponential Functions",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.664813",
+      "last_updated": "2025-08-05T09:23:40.664813"
+    },
+    "Math_Algebra_Rational Expressions": {
+      "bandit_key": "subtopic_Math_Algebra_Rational Expressions",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.664813",
+      "last_updated": "2025-08-05T09:23:40.664813"
+    },
+    "Math_Problem-Solving and Data Analysis_Statistics": {
+      "bandit_key": "subtopic_Math_Problem-Solving and Data Analysis_Statistics",
+      "alpha": 2.830759457933371,
+      "beta": 5.169240542066629,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.21,
+          1.79
+        ],
+        [
+          1.3081818181818181,
+          2.691818181818182
+        ],
+        [
+          1.5586166007905138,
+          3.441383399209486
+        ],
+        [
+          2.4686166007905137,
+          3.531383399209486
+        ],
+        [
+          2.582188029361942,
+          4.417811970638057
+        ],
+        [
+          2.830759457933371,
+          5.169240542066629
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.665813",
+      "last_updated": "2025-08-05T09:29:00.460137"
+    },
+    "Math_Problem-Solving and Data Analysis_Ratios and Proportions": {
+      "bandit_key": "subtopic_Math_Problem-Solving and Data Analysis_Ratios and Proportions",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.665813",
+      "last_updated": "2025-08-05T09:23:40.665813"
+    },
+    "Math_Advanced Math_Function Properties": {
+      "bandit_key": "subtopic_Math_Advanced Math_Function Properties",
+      "alpha": 2.8982352941176472,
+      "beta": 2.101764705882353,
+      "history": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.8399999999999999,
+          1.1600000000000001
+        ],
+        [
+          2.75,
+          1.2500000000000002
+        ],
+        [
+          2.8982352941176472,
+          2.101764705882353
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.665813",
+      "last_updated": "2025-08-05T09:27:55.964396"
+    },
+    "Math_Problem-Solving and Data Analysis_Data Interpretation": {
+      "bandit_key": "subtopic_Math_Problem-Solving and Data Analysis_Data Interpretation",
+      "alpha": 1.0,
+      "beta": 1.0,
+      "history": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "created_at": "2025-08-05T09:23:40.668814",
+      "last_updated": "2025-08-05T09:23:40.668814"
+    }
+  },
+  "total_attempts": 30,
+  "active_rooms": [
+    "room_1_Morka_Math"
+  ]
+}
